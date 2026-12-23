@@ -154,7 +154,7 @@ second copy.
 bun install         # the client packages are optional peers and stay uninstalled
 bun run build       # tsc -p tsconfig.build.json -> lib/index.js + lib/types/
 bun test            # every tests/*.test.ts, no build step
-bun run typecheck   # tsc -p tsconfig.json
+bun run typecheck   # bun check
 bun run sync:check  # diff bundled files against upstream main (needs network)
 bun run sync        # overwrite stale verbatim files (refuses dirty tree w/o --force)
 ```

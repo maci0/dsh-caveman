@@ -53,7 +53,7 @@
   "scripts": {
     "build": "bunx --bun tsc -p tsconfig.build.json",
     "test": "bun test",
-    "typecheck": "bunx --bun tsc -p tsconfig.json",
+    "typecheck": "bun check --no-script",
     "sync:check": "bun scripts/sync-upstream.mjs check",
     "sync": "bun scripts/sync-upstream.mjs sync",
     "test:node": "node --test tests/*.test.*"
